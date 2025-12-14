@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web-cam</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="style" href="index.js">
+</head>
+<body>
+   <main>
+    <section class="judul">
+        <h1>Ayo Photobooth bersama Teman Terbaik</h1>
+        <p>Gunakan pose andalan dan gaya yang sedang trend.</p>
+    </section>
+
+    <section class="photobooth">
+        <div class="camera-container">
+            <video id="video" autoplay></video>
+            <canvas id="canvas" style="display:none;"></canvas>
+        </div>
+        <div class="controls">
+            <button id="start-camera">Start Camera</button>
+            <button id="take-photo">Take Photo</button>
+        </div>
+        <div class="photos">
+            <h2>Photos Taken:</h2>
+            <div id="photo-gallery"></div>
+        </div>
+    </section>
+   </main>
+   <script src="index.js"></script>
+</body>
+</html>
